@@ -2,4 +2,5 @@ numpy>=1.24
 scipy>=1.10
 matplotlib>=3.7
 pytest>=7
-# planned: torch (differentiable simulator), opencv-python (bead tracking), pyserial (hardware)
+torch>=2.2  # differentiable simulator
+# planned: opencv-python (bead tracking), pyserial (hardware)
